@@ -1,0 +1,2 @@
+# License scope
+The MIT license applies to original authored code, including the project build/verification scripts, numerical companion, and original browser code. It does not relicense educational prose, diagrams, generated artwork, names, embedded fonts or upstream libraries. Embedded fonts retain SIL OFL terms and Three.js/KaTeX retain their original MIT notices; see THIRD-PARTY-NOTICES.txt. Public viewing is authorized. No third-party paper, photograph, figure or source file is included. No independent rights are claimed over external links.
