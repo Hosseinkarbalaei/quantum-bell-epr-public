@@ -51,5 +51,7 @@ The source is a reproducible snapshot with embedded generated runtime; it does n
 - [QA and release notes](QA.md)
 - [License scope](LICENSE_SCOPE.md)
 - [Third-party notices](THIRD-PARTY-NOTICES.txt)
+- [Security policy](SECURITY.md)
+- [Changelog](CHANGELOG.md)
 
 The original authored code is MIT-licensed. Educational prose, diagrams and third-party components have distinct terms; see license scope. No full scientific articles or restricted materials are distributed.
